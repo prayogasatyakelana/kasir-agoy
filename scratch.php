@@ -1,0 +1,1 @@
+App\Models\Product::where('id',1)->update(['gambar'=>'products/kopi_susu.png']); App\Models\Product::where('id',2)->update(['gambar'=>'products/nasi_goreng.png']); App\Models\Product::where('id',3)->update(['gambar'=>'products/teh_manis.png']); App\Models\Product::where('id',4)->update(['gambar'=>'products/mie_goreng.png']);
